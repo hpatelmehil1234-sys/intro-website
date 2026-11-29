@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Patel Mehil — IIT Roorkee · Mechanical Engineering</title>
+    <meta
+      name="description"
+      content="Patel Mehil — Undergraduate at IIT Roorkee (Mechanical Engineering), NSS JEE Cell volunteer, building hackathon apps & games while learning Competitive Programming and Machine Learning."
+    />
+    <meta name="theme-color" content="#05050a" />
+    <meta property="og:title" content="Patel Mehil — IIT Roorkee · Mechanical Engineering" />
+    <meta
+      property="og:description"
+      content="Projects, competitive programming profiles, achievements, and interactive builds by Patel Mehil."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <div class="cosmos-layer" aria-hidden="true">
+      <canvas id="blackhole-canvas"></canvas>
+      <div class="cosmos-vignette"></div>
+    </div>
+
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="Home">
+          <span class="brand-code" id="brand-code">&lt;PM/&gt;</span>
+          <span class="brand-name" id="brand-name">Patel Mehil</span>
+        </a>
+
+        <nav class="desktop-nav" aria-label="Primary navigation">
+          <a href="#top">Home</a>
+          <a href="#about">About</a>
+          <a href="#work">Projects</a>
+          <a href="#achievements">Achievements</a>
+          <a href="#stack">Skills</a>
+          <a href="#education">Education</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <a class="status-pill" id="availability-pill" href="#contact">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="availability-label">IIT Roorkee · 2026–2030</span>
+          </a>
+          <button
+            type="button"
+            class="menu-toggle"
+            id="menu-toggle"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+          >
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="mobile-drawer" id="mobile-drawer" hidden>
+        <nav class="mobile-nav" aria-label="Mobile navigation">
+          <a href="#top">Home</a>
+          <a href="#about">About</a>
+          <a href="#work">Projects</a>
+          <a href="#achievements">Achievements</a>
+          <a href="#stack">Skills</a>
+          <a href="#education">Education</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero section">
+        <div class="container hero-grid">
+          <div class="hero-inner">
+            <p class="eyebrow reveal" id="hero-eyebrow">Hello, I'm</p>
+            <h1 class="hero-title reveal">
+              <span class="hero-first" id="hero-first-name">Patel</span>
+              <span class="text-gradient hero-last" id="hero-last-name">Mehil</span>
+            </h1>
+            <p class="hero-summary reveal" id="hero-summary">
+              Mechanical Engineering undergraduate at IIT Roorkee and NSS volunteer (JEE Cell
+              vertical). Currently learning competitive programming, passionate about building
+              interactive apps and games, and eager to explore Machine Learning.
+            </p>
+
+            <div class="hero-cta-row reveal">
+              <a class="btn btn-primary" id="hero-primary-cta" href="#work">
+                <span>View My Work</span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path
+                    d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </a>
+              <a class="btn btn-secondary" id="hero-secondary-cta" href="#contact">Get in Touch</a>
+            </div>
+
+            <div class="social-row reveal" id="hero-socials" aria-label="Direct links"></div>
+          </div>
+
+          <div class="hero-portrait-wrap reveal">
+            <div class="portrait-card surface-card">
+              <div class="portrait-glow" aria-hidden="true"></div>
+              <div class="portrait-frame">
+                <img
+                  id="hero-photo"
+                  src="./assets/mehil.jpg"
+                  alt="Patel Mehil portrait"
+                  loading="eager"
+                />
+              </div>
+              <div class="portrait-badge portrait-badge--top">
+                <span class="badge-dot" aria-hidden="true"></span>
+                <span id="photo-top-badge">NSS · JEE Cell Vertical</span>
+              </div>
+              <div class="portrait-badge portrait-badge--bottom" id="photo-bottom-badge">
+                Learning CP · Exploring ML
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <a class="scroll-indicator" href="#about" aria-label="Scroll to About section">
+          <span class="scroll-mouse">
+            <span class="scroll-wheel"></span>
+          </span>
+        </a>
+      </section>
+
+      <section class="section" id="about">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-tag">01 / Introduction</span>
+            <h2 class="section-title" id="about-title">About me</h2>
+          </div>
+
+          <div class="about-layout">
+            <div class="about-left">
+              <div class="about-copy surface-card reveal" id="about-copy"></div>
+              <div class="vision-card surface-card reveal">
+                <h3 class="vision-title" id="vision-title">Vision for College Life</h3>
+                <ul class="vision-list" id="vision-list"></ul>
+              </div>
+            </div>
+            <div class="highlights-grid" id="about-highlights"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="work">
+        <div class="container">
+          <div class="section-header section-header--split reveal">
+            <div>
+              <span class="section-tag">02 / Selected Work</span>
+              <h2 class="section-title">Featured Projects</h2>
+              <p class="section-subtitle" id="projects-subtitle">
+                From atmospheric sci-fi games to centralized campus platforms — projects built at
+                hackathons to solve real problems.
+              </p>
+            </div>
+            <div class="filter-bar" id="project-filters" role="tablist" aria-label="Filter projects"></div>
+          </div>
+
+          <div class="showcase-list" id="projects-grid"></div>
+        </div>
+      </section>
+
+      <section class="section" id="achievements">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-tag">03 / Recognition &amp; Activities</span>
+            <h2 class="section-title">Achievements, NSS &amp; Certifications</h2>
+          </div>
+
+          <div class="achievements-grid" id="achievements-grid"></div>
+        </div>
+      </section>
+
+      <section class="section" id="stack">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-tag">04 / Interests, Skills &amp; Profiles</span>
+            <h2 class="section-title">Skills, Interests &amp; Competitive Coding</h2>
+          </div>
+
+          <div class="stack-grid" id="stack-grid"></div>
+          <div class="coding-profiles-grid" id="coding-profiles-grid"></div>
+        </div>
+      </section>
+
+      <section class="section" id="education">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-tag">05 / Background</span>
+            <h2 class="section-title">Education &amp; Campus Journey</h2>
+          </div>
+
+          <div class="timeline" id="education-list"></div>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <div class="container">
+          <div class="contact-card surface-card reveal">
+            <div class="contact-info">
+              <span class="section-tag">06 / Contact</span>
+              <h2 class="section-title" id="contact-heading">Let's connect</h2>
+              <p class="contact-subtext" id="contact-subtext">
+                Open to hackathons, competitive programming, ML study groups, NSS initiatives, and
+                building interactive tech.
+              </p>
+
+              <div class="contact-details">
+                <div class="email-box">
+                  <a
+                    class="email-link"
+                    id="contact-email-link"
+                    href="mailto:Hpaatelmehil1234@gmail.com"
+                  >
+                    Hpaatelmehil1234@gmail.com
+                  </a>
+                  <button type="button" class="btn btn-ghost" id="copy-email-btn">
+                    Copy email
+                  </button>
+                </div>
+
+                <div class="contact-meta-grid">
+                  <div class="contact-meta-item">
+                    <span class="contact-meta-label">Phone</span>
+                    <a class="contact-meta-value" id="contact-phone" href="tel:+918487923493">
+                      +91 8487923493
+                    </a>
+                  </div>
+                  <div class="contact-meta-item">
+                    <span class="contact-meta-label">Location</span>
+                    <span class="contact-meta-value" id="contact-address">
+                      New Shahibaug, Ahmedabad, Gujarat
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <form class="contact-form" id="contact-form">
+              <div class="form-field">
+                <label for="sender-name">Your name</label>
+                <input
+                  id="sender-name"
+                  name="name"
+                  type="text"
+                  placeholder="Your name"
+                  required
+                />
+              </div>
+              <div class="form-field">
+                <label for="sender-subject">Topic</label>
+                <input
+                  id="sender-subject"
+                  name="subject"
+                  type="text"
+                  placeholder="Collaboration, hackathon, or CP/ML"
+                  required
+                />
+              </div>
+              <div class="form-field">
+                <label for="sender-message">Message</label>
+                <textarea
+                  id="sender-message"
+                  name="message"
+                  rows="4"
+                  placeholder="Write a quick message..."
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full">
+                Compose email
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner reveal">
+        <p class="footer-copy">
+          &copy; <span id="footer-year"></span> <span id="footer-name">Patel Mehil</span> · IIT
+          Roorkee.
+        </p>
+        <a class="footer-top" href="#top">Back to top &uarr;</a>
+      </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+    <script src="./profile.js"></script>
+    <script src="./main.js"></script>
+  </body>
+</html>
